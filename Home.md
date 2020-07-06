@@ -5,3 +5,6 @@ The Time Table Management System is basically updating a convenient and easy to 
 
 # Entity Relationship Diagram
 ![ER Diagram](https://github.com/CS311GroupProject-TimeTableSystem/MainProject/blob/master/Diagrams/ER/ER%20diagram.jpg)
+
+# Architectural Diagram
+![Architectural Diagram](https://github.com/CS311GroupProject-TimeTableSystem/MainProject/blob/master/Diagrams/Architectural/ARCHITECHTURAL%20s16909.jpg)
