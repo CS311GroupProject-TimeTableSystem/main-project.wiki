@@ -9,3 +9,6 @@ The Time Table Management System is basically updating a convenient and easy to 
 
 # Architectural Diagram
 ![Architectural Diagram](https://github.com/CS311GroupProject-TimeTableSystem/MainProject/blob/master/Diagrams/Architectural/ARCHITECHTURAL%20s16909.jpg)
+
+# Use Case Diagram
+![Use Case Diagram](https://github.com/CS311GroupProject-TimeTableSystem/main-project/blob/master/Diagrams/Behavioral/UseCase_s16909.jpg)
