@@ -3,8 +3,6 @@ Run `git clone https://github.com/CS311GroupProject-TimeTableSystem/timetable-ap
 
 ***
 
-(**PLEASE NOTE THAT DUE TO SOME UNDERGOING CHANGES THESE INSTALLATION METHODS MAY NOT WORK AT THE MOMENT!**)
-
 ***
 
 * ### Installing `Node.js`
