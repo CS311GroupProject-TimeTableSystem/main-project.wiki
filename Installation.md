@@ -1,5 +1,5 @@
 # How to clone the repository for the development purpose
-Run `git clone https://github.com/CS311GroupProject-TimeTableSystem/timetable-app.git` to clone the `timetable-app` repository into your local folder. Use `Command Prompt` to run following commands inside the cloned repository.
+Run `git clone https://github.com/CS311GroupProject-TimeTableSystem/timetable-app.git` to clone the `timetable-app` repository into your local folder. Use `Command Prompt` to run following commands inside the cloned repository([visit the app repository here](https://github.com/CS311GroupProject-TimeTableSystem/timetable-app.git)).
 
 ***
 
