@@ -1,5 +1,5 @@
-# How to clone the repository for development purpose
-Run `git clone https://github.com/CS311GroupProject-TimeTableSystem/MainProject.git` to clone the repository into your local folder. Development files are inside the `Prototype` folder. Use `Command Prompt` to run following commands inside the `Prototype` folder.
+# How to clone the repository for the development purpose
+Run `git clone https://github.com/CS311GroupProject-TimeTableSystem/timetable-app.git` to clone the `timetable-app` repository into your local folder. Use `Command Prompt` to run following commands inside the cloned repository.
 
 ***
 
@@ -10,5 +10,11 @@ Run `git clone https://github.com/CS311GroupProject-TimeTableSystem/MainProject.
 * ### Installing `Node.js`
 Install the latest version of [Node.js](https://nodejs.org/en/) in order to run `npm` commands.
 
-* ### Installing `Lite Server`
-[Lite Server](https://github.com/johnpapa/lite-server) version `2.5.4` is used here for development dependency of this project. After installing the `Lite Server`, run `npm start` to start the local server. It will be opened in your default browser. (check `devDependencies` inside the `package.json` file for more info)
+* ### Installing `yarn`
+Install [yarn](https://classic.yarnpkg.com/en/docs/install/) in order to run `yarn` commands.
+
+* ### Installing `React` globally
+This app is based on `Reactjs`. So, before you start developing the app, you need to install `React` globally on your computer([visit React web site for more info](https://reactjs.org/)). run `npm install -g create-react-app` command in the `Command Prompt` to install `React` globally.
+
+* ### Start developing
+After installing `React` on your computer, go to the developing folder that you cloned before using `Command Prompt` and run `npm install`. After that, run `yarn start` to run the app on the local server([for more info](https://cs311groupproject-timetablesystem.github.io/timetable-app/)).
