@@ -3,8 +3,6 @@ Run `git clone https://github.com/CS311GroupProject-TimeTableSystem/timetable-ap
 
 ***
 
-***
-
 * ### Installing `Node.js`
 Install the latest version of [Node.js](https://nodejs.org/en/) in order to run `npm` commands.
 
