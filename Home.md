@@ -12,3 +12,6 @@ The Time Table Management System is basically updating a convenient and easy to 
 
 # Use Case Diagram
 ![Use Case Diagram](https://github.com/CS311GroupProject-TimeTableSystem/main-project/blob/master/Diagrams/Behavioral/UseCase_s16909.jpg)
+
+# Sequence Diagram
+![Sequence Diagram](https://github.com/CS311GroupProject-TimeTableSystem/main-project/blob/master/Diagrams/Sequence/S-16-502%20Sequence%20diagram.png)
